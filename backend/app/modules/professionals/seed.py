@@ -87,8 +87,8 @@ def ensure_demo_directory_seeded(db: Session, count: int = 120) -> int:
             company, industry = COMPANIES[idx % len(COMPANIES)]
             role = ROLES[(idx * 3) % len(ROLES)]
             university = UNIVERSITIES[(idx * 5) % len(UNIVERSITIES)]
-            location = LOCATIONS[(idx * 2) % len(LOCATIONS)]
-            hometown = LOCATIONS[(idx * 3 + 1) % len(LOCATIONS)]
+            location = LOCATIONS[(idx * 3) % len(LOCATIONS)]
+            hometown = LOCATIONS[(idx * 5 + 1) % len(LOCATIONS)]
             exp_years = 1 + (idx % 12)
             skills = rng.sample(SKILLS_POOL, k=4)
             interests = rng.sample(INTERESTS_POOL, k=3)
